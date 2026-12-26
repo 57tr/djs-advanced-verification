@@ -1,0 +1,23 @@
+{
+  "name": "djs-advanced-verification",
+  "version": "3.0.0",
+  "description": "Captcha verification system for discord.js bots, with a database for different guilds.",
+  "license": "MIT",
+  "author": "57tr",
+  "repository": "github:57tr/djs-advanced-verification",
+  "private": true,
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "captcha-canvas": "^3.4.0",
+    "discord.js": "^14.29.0",
+    "mongoose": "^9.13.6"
+  },
+  "allowScripts": {
+    "skia-canvas": true
+  }
+}
